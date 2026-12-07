@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Jini Solutions: Small Studio. Big Ideas.</title>
   <meta name="description"
-        content="Jini Solutions: Small, independent apps from Bucharest, Romania. Apps: Amethyst, Day OK.">
+        content="Jini Solutions: Small, independent apps from Bucharest, Romania. Apps: Amethyst, Day OK, Ruby Detective Sudoku.">
   <meta name="theme-color" content="#1F2937">
   <link rel="icon" href="images/favicon-32.png">
   <link rel="icon" href="images/favicon-192.png">
@@ -14,7 +14,7 @@
   <meta property="og:site_name" content="Jini Solutions">
   <meta property="og:locale" content="en_US">
   <meta property="og:title" content="Jini Solutions: Small Studio. Big Ideas.">
-  <meta property="og:description" content="Jini Solutions: Small, independent apps from Bucharest, Romania. Apps: Amethyst, Day OK.">
+  <meta property="og:description" content="Jini Solutions: Small, independent apps from Bucharest, Romania. Apps: Amethyst, Day OK, Ruby Detective Sudoku.">
   <meta property="og:url" content="https://jini.solutions/">
   <meta property="og:image" content="https://jini.solutions/images/og/home.jpg">
   <meta property="og:image:width" content="1200">
@@ -494,6 +494,34 @@ main.wide { max-width: 1160px; }
   padding: 36px 20px; text-align: center; color: var(--muted);
 }
 
+/* ── Pixel art and the three story cards (Ruby, 2026-12-07) ─ */
+img.pixel { image-rendering: pixelated; }
+.modes {
+  display: grid; gap: 16px; margin-top: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+}
+.mode {
+  background: #F6EEDC; border: 3px solid #4A2E1E; border-radius: 6px;
+  overflow: hidden; display: flex; flex-direction: column;
+}
+.mode h3 {
+  background: var(--mode, var(--hero)); color: #FBF3E2;
+  font-size: 1.3rem; font-weight: 800; text-align: center;
+  padding: 10px 12px; border-bottom: 3px solid #4A2E1E;
+}
+.mode--detective { --mode: #6B1B23; }
+.mode--cats { --mode: #7A4A2A; }
+.mode--christmas { --mode: #24513B; }
+.mode-art { text-align: center; padding: 16px 12px 4px; }
+.mode-cast {
+  display: flex; justify-content: center; gap: 6px; margin: 0 12px 8px !important;
+}
+.mode > p { padding: 0 16px; font-size: 1rem; }
+.mode > p.mode-rule {
+  margin-top: auto; padding: 10px 16px 14px; font-size: 0.95rem;
+  font-style: italic; color: #4A2E1E; border-top: 1px dashed #C9B48F;
+}
+
 /* ── Phones and small tablets ───────────────────────────── */
 @media (max-width: 640px) {
   .site-bar { padding: 8px 16px; }
@@ -572,6 +600,24 @@ main.wide { max-width: 1160px; }
           <span class="app-soon">Planned for Google Play in late November 2026</span>
           <a href="dayok/index.html">About Day OK</a>
           <a href="dayok/privacy/index.html">Privacy policy</a>
+        </p>
+      </article>
+      <article class="app-card" id="ruby" style="--accent:#9B1C31"
+               aria-labelledby="ruby-title">
+        <div class="app-head">
+          <img class="app-icon" src="images/apps/ruby.png" alt="" width="64" height="64">
+          <div>
+            <h3 id="ruby-title"><a href="ruby/index.html">Ruby Detective Sudoku</a></h3>
+            <p class="app-tagline">A cosy logic puzzle with a small mystery inside.</p>
+          </div>
+        </div>
+        <p class="app-price">Free to try · No ads</p>
+        <ul class="badges" aria-label="Platforms"><li>Android</li><li>Phone</li></ul>
+        <p>Place everyone on the grid, one to a row and one to a column, from what each person says. The one person alone in an area with the lost thing found it. Three stories: Detective, Cats and Christmas. No ads, no account, and it plays offline.</p>
+        <p class="app-links">
+          <span class="app-soon">Coming soon to Google Play</span>
+          <a href="ruby/index.html">About Ruby Detective Sudoku</a>
+          <a href="ruby/privacy/index.html">Privacy policy</a>
         </p>
       </article>
     </div>
