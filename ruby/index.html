@@ -16,9 +16,9 @@
   <meta property="og:title" content="Ruby Detective Sudoku: A cosy logic puzzle with a small mystery inside">
   <meta property="og:description" content="Ruby Detective Sudoku: A cosy logic puzzle with a small mystery inside. Place everyone on the grid, one to a row and one to a column, from what each person says. The one person alone in an area with the lost thing found it. Three stories: Detective, Cats and Christmas. No ads, no account, and it plays offline.">
   <meta property="og:url" content="https://jini.solutions/ruby/">
-  <meta property="og:image" content="https://jini.solutions/images/og/ruby.jpg">
+  <meta property="og:image" content="https://jini.solutions/images/og/ruby.jpg?v=2">
   <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
+  <meta property="og:image:height" content="586">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://jini.solutions/ruby/">
   <style>
@@ -47,7 +47,7 @@ body {
 a { color: var(--dark); text-decoration: none; }
 /* Links inside running text are visible without hovering (2026-09-18):
    the legal frameworks on the privacy page, the studio name on Contact. */
-.prose a, #contact a, #about a, #privacy a, .section-link a {
+.prose a, #contact a, #about a, #privacy a, .section-link a, .faq a {
   color: var(--link); text-decoration: underline; text-underline-offset: 2px;
 }
 a:focus-visible, button:focus-visible {
@@ -316,6 +316,7 @@ footer .studio-line { margin-top: 6px; font-size: 13px; color: var(--muted); }
 .faq details:last-child { border-bottom: 1px solid var(--border); }
 .faq summary { cursor: pointer; font-weight: 700; font-size: 1.0625rem; }
 .faq details p { margin: 8px 0 0; }
+.faq details ul.features { margin-top: 4px; }
 ul.features + p { margin-top: 14px; }
 .contact-block { text-align: center; }
 .contact-block h2 { text-align: left; }
@@ -365,7 +366,16 @@ ul.features + p { margin-top: 14px; }
 .shot figcaption { font-size: 14px; color: var(--muted); margin-top: 6px; }
 @media (min-width: 900px) {
   .shots { flex-wrap: wrap; overflow: visible; justify-content: space-between; }
-  .shot { width: calc((100% - 5 * 14px) / 6); }
+  .shot { width: calc((100% - 6 * 14px) / 7); }   /* seven captures a row */
+}
+/* Phone, tablet and foldable groups (Ruby, 2026-12-20): the foldable
+   captures mix three shapes, so they share one height, not one width. */
+#screenshots h3 { font-size: 1.1rem; font-weight: 700; margin: 20px 0 8px; }
+.shots.shots--fold .shot { width: min-content; }
+.shots.shots--fold .shot img { width: auto; max-width: none; height: 220px; }
+@media (min-width: 900px) {
+  .shots.shots--fold { justify-content: flex-start; }
+  .shots.shots--fold .shot img { height: 180px; }
 }
 
 /* ── Rights table on the privacy page ───────────────────── */
@@ -570,8 +580,8 @@ img.pixel { image-rendering: pixelated; }
 
 <div class="hero">
   <a class="zoom" href="../images/ruby/banner.jpg" data-caption="Ruby Detective Sudoku">
-    <img src="../images/ruby/banner.jpg" width="1280" height="715"
-         alt="A pixel-art grid of rooms and a garden on a sheet of parchment, five people on it, and a magnifying glass over a ruby">
+    <img src="../images/ruby/banner.jpg" width="1024" height="500"
+         alt="Ruby Detective Sudoku: Who found the lost ruby? Beside the words, a pixel-art board of a river, a jetty and a beach, people on it, and a magnifying glass over a ruby">
   </a>
 </div>
 
@@ -638,6 +648,7 @@ img.pixel { image-rendering: pixelated; }
     <h2>Screenshots</h2>
     <p class="lang-label">From the game as it is today. Tap a picture to enlarge it;
       scroll sideways on a phone.</p>
+    <h3>Phone</h3>
     <div class="shots">
       <figure class="shot">
         <a class="zoom" href="../images/ruby/01_place.jpg" data-caption="Place everyone from what they say">
@@ -689,6 +700,117 @@ img.pixel { image-rendering: pixelated; }
         <figcaption>Cases that grow with you</figcaption>
       </figure>
     </div>
+    <h3>Tablet</h3>
+    <div class="shots">
+      <figure class="shot">
+        <a class="zoom" href="../images/ruby/tablet/01_place.jpg" data-caption="Place everyone from what they say">
+          <img src="../images/ruby/tablet/01_place.jpg" alt="On a tablet: a Detective case at the beach, a numbered five by five grid with three people placed, crosses on the squares ruled out, and the statements below" loading="lazy"
+               width="720" height="1280">
+        </a>
+        <figcaption>Place everyone from what they say</figcaption>
+      </figure>
+      <figure class="shot">
+        <a class="zoom" href="../images/ruby/tablet/02_hint.jpg" data-caption="Hints that show the next step">
+          <img src="../images/ruby/tablet/02_hint.jpg" alt="On a tablet: a hint on the grid, the Hills area outlined and the line: Carl said: He was in the Hills" loading="lazy"
+               width="720" height="1280">
+        </a>
+        <figcaption>Hints that show the next step</figcaption>
+      </figure>
+      <figure class="shot">
+        <a class="zoom" href="../images/ruby/tablet/03_glossary.jpg" data-caption="Every word means one thing">
+          <img src="../images/ruby/tablet/03_glossary.jpg" alt="On a tablet: the glossary card for Beside, with a small grid, an example and what the word means" loading="lazy"
+               width="720" height="1280">
+        </a>
+        <figcaption>Every word means one thing</figcaption>
+      </figure>
+      <figure class="shot">
+        <a class="zoom" href="../images/ruby/tablet/04_wrong.jpg" data-caption="See where you went wrong">
+          <img src="../images/ruby/tablet/04_wrong.jpg" alt="On a tablet: a piece placed on a wrong square, marked with a red corner cross, and the line: Wrong square" loading="lazy"
+               width="720" height="1280">
+        </a>
+        <figcaption>See where you went wrong</figcaption>
+      </figure>
+      <figure class="shot">
+        <a class="zoom" href="../images/ruby/tablet/05_solved.jpg" data-caption="One answer. No guessing.">
+          <img src="../images/ruby/tablet/05_solved.jpg" alt="On a tablet: a solved case, a magnifying glass over a wallet and a Case solved stamp" loading="lazy"
+               width="720" height="1280">
+        </a>
+        <figcaption>One answer. No guessing.</figcaption>
+      </figure>
+      <figure class="shot">
+        <a class="zoom" href="../images/ruby/tablet/06_stories.jpg" data-caption="Three stories, one puzzle">
+          <img src="../images/ruby/tablet/06_stories.jpg" alt="On a tablet: a Cats case on a farm with three cats placed" loading="lazy"
+               width="720" height="1280">
+        </a>
+        <figcaption>Three stories, one puzzle</figcaption>
+      </figure>
+      <figure class="shot">
+        <a class="zoom" href="../images/ruby/tablet/07_large.jpg" data-caption="Cases that grow with you">
+          <img src="../images/ruby/tablet/07_large.jpg" alt="On a tablet: a very hard case, a ten by ten grid of a forest with a lake, a stream, a cabin and a cave" loading="lazy"
+               width="720" height="1280">
+        </a>
+        <figcaption>Cases that grow with you</figcaption>
+      </figure>
+    </div>
+    <h3>Foldable</h3>
+    <div class="shots shots--fold">
+      <figure class="shot">
+        <a class="zoom" href="../images/ruby/foldable/01_place_10x16.jpg" data-caption="Place everyone from what they say">
+          <img src="../images/ruby/foldable/01_place_10x16.jpg" alt="On a folded phone's outer screen: a Detective case at the beach with the statements below" loading="lazy"
+               width="800" height="1280">
+        </a>
+        <figcaption>Place everyone from what they say</figcaption>
+      </figure>
+      <figure class="shot">
+        <a class="zoom" href="../images/ruby/foldable/01_place_1x1.jpg" data-caption="Place everyone from what they say">
+          <img src="../images/ruby/foldable/01_place_1x1.jpg" alt="On an open foldable: the beach case with the grid on the left and the statements on the right" loading="lazy"
+               width="1100" height="1100">
+        </a>
+        <figcaption>Place everyone from what they say</figcaption>
+      </figure>
+      <figure class="shot">
+        <a class="zoom" href="../images/ruby/foldable/01_place_4x3.jpg" data-caption="Place everyone from what they say">
+          <img src="../images/ruby/foldable/01_place_4x3.jpg" alt="On an open foldable held sideways: the beach case, the grid large on the left and the statements on the right" loading="lazy"
+               width="1280" height="960">
+        </a>
+        <figcaption>Place everyone from what they say</figcaption>
+      </figure>
+      <figure class="shot">
+        <a class="zoom" href="../images/ruby/foldable/02_hint_1x1.jpg" data-caption="Hints that show the next step">
+          <img src="../images/ruby/foldable/02_hint_1x1.jpg" alt="On an open foldable: a hint, the Hills area outlined on the grid and the hint strip beside the statements" loading="lazy"
+               width="1100" height="1100">
+        </a>
+        <figcaption>Hints that show the next step</figcaption>
+      </figure>
+      <figure class="shot">
+        <a class="zoom" href="../images/ruby/foldable/02_hint_4x3.jpg" data-caption="Hints that show the next step">
+          <img src="../images/ruby/foldable/02_hint_4x3.jpg" alt="On an open foldable held sideways: a hint, the Hills area outlined on the grid" loading="lazy"
+               width="1280" height="960">
+        </a>
+        <figcaption>Hints that show the next step</figcaption>
+      </figure>
+      <figure class="shot">
+        <a class="zoom" href="../images/ruby/foldable/04_wrong_10x16.jpg" data-caption="See where you went wrong">
+          <img src="../images/ruby/foldable/04_wrong_10x16.jpg" alt="On a folded phone's outer screen: a piece on a wrong square, marked with a red corner cross" loading="lazy"
+               width="800" height="1280">
+        </a>
+        <figcaption>See where you went wrong</figcaption>
+      </figure>
+      <figure class="shot">
+        <a class="zoom" href="../images/ruby/foldable/05_solved_10x16.jpg" data-caption="One answer. No guessing.">
+          <img src="../images/ruby/foldable/05_solved_10x16.jpg" alt="On a folded phone's outer screen: a solved case with a Case solved stamp" loading="lazy"
+               width="800" height="1280">
+        </a>
+        <figcaption>One answer. No guessing.</figcaption>
+      </figure>
+      <figure class="shot">
+        <a class="zoom" href="../images/ruby/foldable/06_stories_1x1.jpg" data-caption="Three stories, one puzzle">
+          <img src="../images/ruby/foldable/06_stories_1x1.jpg" alt="On an open foldable: a Cats case on a farm, the grid beside the statements" loading="lazy"
+               width="1100" height="1100">
+        </a>
+        <figcaption>Three stories, one puzzle</figcaption>
+      </figure>
+    </div>
   </section>
 
   <section id="features">
@@ -722,8 +844,9 @@ img.pixel { image-rendering: pixelated; }
   </section>
 
   <section id="books">
-    <h2>Puzzle books: coming soon</h2>
-    <p>Three printed puzzle books are on the way, one for each story, 120 cases each. Every case in the books carries a code: type it in the app to play that case on your phone, with hints.</p>
+    <h2>Puzzle books</h2>
+    <p>Three puzzle books, one for each story, 120 cases each. In English they are out now as printable PDFs on Etsy, and Volume 1 is out as a paperback on Amazon. The German and French paperbacks are coming soon. Every case in the books carries a code: type it in the app to play that case on your phone, with hints.</p>
+    <p class="section-link"><a href="#faq-where">Where to get them</a></p>
   </section>
 
   <section id="sprites">
@@ -766,9 +889,17 @@ img.pixel { image-rendering: pixelated; }
       <summary>Is it for children?</summary>
       <p>The stories are gentle: nobody is hurt, and every case is about something lost and found. The easy levels suit older children, and the hard ones will keep adults thinking. The app collects no personal data from anyone.</p>
     </details>
-    <details>
-      <summary>When can I get it?</summary>
-      <p>It is coming soon to Google Play, for Android devices.</p>
+    <details id="faq-where">
+      <summary>Where can I get it?</summary>
+      <p>The printable PDF books, in English, are on Etsy:</p>
+      <ul class="features">
+        <li><a href="https://www.etsy.com/listing/4644748992/ruby-detective-sudoku-vol-1-detective" rel="noopener">Volume 1, Detective</a></li>
+        <li><a href="https://www.etsy.com/listing/4644761781/ruby-detective-sudoku-vol-2-cats-120" rel="noopener">Volume 2, Cats</a></li>
+        <li><a href="https://www.etsy.com/listing/4644763939/ruby-detective-sudoku-vol-3-christmas" rel="noopener">Volume 3, Christmas</a></li>
+      </ul>
+      <p>The printed paperback, in English, is on Amazon: <a href="https://www.amazon.com/dp/B0HWZ58HY2" rel="noopener">Volume 1, Detective</a>. The German and French paperbacks are coming soon.</p>
+      <p>Coming soon: the app on Android and iPhone, more books and more PDFs.</p>
+      <p>In the app you can play every grid from every book, plus many more grids.</p>
     </details>
   </section>
 
