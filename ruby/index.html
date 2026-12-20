@@ -370,7 +370,9 @@ ul.features + p { margin-top: 14px; }
 }
 /* Phone, tablet and foldable groups (Ruby, 2026-12-20): the foldable
    captures mix three shapes, so they share one height, not one width. */
-#screenshots h3 { font-size: 1.1rem; font-weight: 700; margin: 20px 0 8px; }
+#screenshots h3, #books h3 { font-size: 1.1rem; font-weight: 700; margin: 20px 0 8px; }
+#books .book-links { margin: 0 0 8px 1.2em; padding: 0; }
+#books .book-links li { margin: 4px 0; }
 .shots.shots--fold .shot { width: min-content; }
 .shots.shots--fold .shot img { width: auto; max-width: none; height: 220px; }
 @media (min-width: 900px) {
@@ -573,7 +575,10 @@ img.pixel { image-rendering: pixelated; }
   <p>A cosy logic puzzle with a small mystery inside.</p>
   <p class="price-line">One-time purchase · No ads · No subscription · No account</p>
   <div class="cta-row">
-    <span class="cta-soon">Coming soon to Google Play</span>
+    <a class="cta-btn" href="#books-pdfs">Puzzle PDFs on Etsy</a>
+    <a class="cta-btn" href="https://www.amazon.com/dp/B0HWZ58HY2" rel="noopener">Paperback on Amazon</a>
+    <a class="cta-btn" href="https://everythinglowercase.itch.io/sapphire-sprite-pack" rel="noopener">Sprite pack on itch.io</a>
+    <span class="cta-soon">App coming soon to Google Play</span>
   </div>
   <p class="platforms">For Android devices.</p>
 </div>
@@ -591,6 +596,7 @@ img.pixel { image-rendering: pixelated; }
   <a href="#screenshots">Screenshots</a>
   <a href="#features">Features</a>
   <a href="#books">Books</a>
+  <a href="#sprites">Pixel art</a>
   <a href="#privacy">Privacy</a>
   <a href="#faq">FAQ</a>
 </nav>
@@ -845,8 +851,16 @@ img.pixel { image-rendering: pixelated; }
 
   <section id="books">
     <h2>Puzzle books</h2>
-    <p>Three puzzle books, one for each story, 120 cases each. In English they are out now as printable PDFs on Etsy, and Volume 1 is out as a paperback on Amazon. The German and French paperbacks are coming soon. Every case in the books carries a code: type it in the app to play that case on your phone, with hints.</p>
-    <p class="section-link"><a href="#faq-where">Where to get them</a></p>
+    <p>Three puzzle books, one for each story, 120 cases each. Every case in the books carries a code: type it in the app to play that case on your phone, with hints.</p>
+    <h3 id="books-pdfs">Puzzle PDFs</h3>
+    <p>Printable PDF books in English, on Etsy, A4 and US Letter:</p>
+    <ul class="section-link book-links">
+      <li><a href="https://www.etsy.com/listing/4644748992/ruby-detective-sudoku-vol-1-detective" rel="noopener">Volume 1, Detective</a></li>
+      <li><a href="https://www.etsy.com/listing/4644761781/ruby-detective-sudoku-vol-2-cats-120" rel="noopener">Volume 2, Cats</a></li>
+      <li><a href="https://www.etsy.com/listing/4644763939/ruby-detective-sudoku-vol-3-christmas" rel="noopener">Volume 3, Christmas</a></li>
+    </ul>
+    <h3 id="books-paperbacks">Paperbacks</h3>
+    <p class="section-link">In English, on Amazon: <a href="https://www.amazon.com/dp/B0HWZ58HY2" rel="noopener">Volume 1, Detective</a>. The German and French paperbacks are coming soon.</p>
   </section>
 
   <section id="sprites">
